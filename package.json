@@ -1,0 +1,1 @@
+{"name":"whats-my-name","private":true,"scripts":{"build":"node scripts/build-pwa.cjs","test":"node tests/model.cjs && node tests/browser.cjs && node tests/clinic.cjs && node tests/offline.cjs"}}

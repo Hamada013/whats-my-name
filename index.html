@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="assets/suite-child.js"></script>
+<title>ما اسمي؟ · What's My Name?</title><meta name="description" content="نكتشف اسم الصورة بالتلميحات: تدريب التسمية وإيجاد الكلمة للأطفال"><meta name="theme-color" content="#edf1fb"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ما اسمي؟"><meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="assets/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/flow-ui.css"><link rel="stylesheet" href="assets/parent-gate.css"><link rel="stylesheet" href="assets/child-level.css"><link rel="stylesheet" href="assets/intervention.css"><link rel="stylesheet" href="assets/app.css"><link rel="stylesheet" href="assets/suite-motion.css">
+<script defer src="assets/data.js"></script><script defer src="assets/icons.js"></script><script defer src="assets/sound.js"></script><script defer src="assets/store.js"></script>
+<script defer src="assets/accounts.js" data-app="naming"></script><script defer src="assets/parent-gate.js"></script><script defer src="assets/child-level.js"></script>
+<script defer src="assets/intervention-goals.js"></script><script defer src="assets/plan-auto.js"></script><script defer src="assets/road.js"></script><script defer src="assets/intervention.js"></script>
+<script defer src="assets/speech-sync.js" data-app="naming"></script><script defer src="assets/speech-entry.js" data-app="naming"></script>
+<script defer src="assets/charts.js"></script><script defer src="assets/report.js"></script><script defer src="assets/home-message.js"></script><script defer src="assets/suite-motion.js"></script><script defer src="assets/app.js"></script>
+<script defer src="assets/update-note.js" data-manual data-home="body[data-view=home]"></script><script defer src="assets/pwa.js"></script>
+</head>
+<body data-view="home">
+<div id="app"></div>
+<section id="tools" class="page" dir="rtl" lang="ar" hidden>
+<header class="bar"><button type="button" class="round" id="tools-home" data-go="home" aria-label="الرئيسية" title="الرئيسية"></button><h1>أدوات المعالج</h1><span class="gap"></span></header>
+<main class="wide"><p class="lead" id="current"></p><div class="rows"><button type="button" class="row" id="open-accounts" data-accounts></button><button type="button" class="row" id="open-report"></button><button type="button" class="row" data-open-plan hidden></button><button type="button" class="row" id="tools-lock" data-lock></button></div><p class="lead" id="offline" role="status"></p></main>
+</section>
+<button type="button" data-therapist hidden></button>
+<dialog id="ask" aria-labelledby="ask-q"></dialog>
+<dialog id="accounts" class="suite-account-dialog" aria-labelledby="accounts-title"><div class="account-head"><h2 id="accounts-title">حسابات الأطفال</h2><div class="account-head-tools"><button type="button" data-close aria-label="إغلاق" title="إغلاق"></button></div></div><div id="account-list"></div></dialog>
+<div id="live" class="sr" aria-live="polite"></div>
+</body>
+</html>
