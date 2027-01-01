@@ -27,7 +27,7 @@ button{transition:transform .16s,background-color .16s,box-shadow .16s,opacity .
 .dock .main{min-width:min(240px,46vw)}.count{color:var(--soft);font-size:16px}
 
 /* ---- Home ---- */
-.brand{display:flex;align-items:center;gap:10px;font-size:20px;flex:1}.brand img{width:46px;height:46px;object-fit:contain;border-radius:14px}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;flex:1}.brand img{width:46px;height:46px;object-fit:contain}
 .home main{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding-bottom:18px}
 .hero{position:relative;width:min(380px,74vw,max(150px,100vh - 600px));aspect-ratio:1;display:grid;place-items:center;margin-top:46px}
 .stage{position:absolute;inset:6% 6% 6% 6%;border-radius:50%;background:radial-gradient(circle at 50% 36%,#fff 0 42%,#f5f8ff 70%,var(--deep) 100%);box-shadow:var(--shadow)}
